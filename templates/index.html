@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vidyora | Learn Beyond Language</title>
+
+    <meta name="description"
+          content="Vidyora is an AI-powered multilingual education platform that makes learning accessible to everyone.">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- NAVIGATION BAR -->
+
+<header class="navbar">
+
+    <a href="#home" class="logo">
+
+        <span class="logo-icon">✦</span>
+
+        Vidyora
+
+    </a>
+
+
+    <nav class="navigation">
+
+        <a href="#home">Home</a>
+
+        <a href="#features">Features</a>
+
+        <a href="#translator">Translator</a>
+
+        <a href="#learning">AI Learning</a>
+
+        <a href="#quiz">Quiz</a>
+
+        <a href="#analytics">Analytics</a>
+
+    </nav>
+
+
+    <div class="nav-actions">
+
+        <button class="theme-toggle"
+                id="themeToggle"
+                onclick="toggleTheme()"
+                aria-label="Toggle dark mode">
+
+            🌙
+
+        </button>
+
+
+        <a href="#translator" class="nav-button">
+
+            Start Learning →
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+
+    <div class="hero-content">
+
+
+        <span class="badge">
+
+            ✨ AI POWERED LEARNING PLATFORM
+
+        </span>
+
+
+        <h1>
+
+            Learn Without
+
+            <span>Language Barriers.</span>
+
+        </h1>
+
+
+        <p>
+
+            Discover a smarter way to learn.
+
+            Translate, understand and explore educational
+
+            topics in the language you love.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+
+            <a href="#translator" class="primary-btn">
+
+                Start Learning Now →
+
+            </a>
+
+
+            <a href="#features" class="secondary-btn">
+
+                Explore Features
+
+            </a>
+
+
+        </div>
+
+
+
+        <div class="hero-stats">
+
+
+            <div>
+
+                <h3>6+</h3>
+
+                <p>Languages</p>
+
+            </div>
+
+
+            <div>
+
+                <h3>AI</h3>
+
+                <p>Smart Learning</p>
+
+            </div>
+
+
+            <div>
+
+                <h3>24/7</h3>
+
+                <p>Learning Support</p>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- HERO IMAGE AREA -->
+
+    <div class="hero-visual">
+
+
+        <div class="floating-card card-one">
+
+            🌍 Learn in your language
+
+        </div>
+
+
+        <div class="book-circle">
+
+            📚
+
+        </div>
+
+
+        <div class="floating-card card-two">
+
+            ✨ AI Learning Assistant
+
+        </div>
+
+
+        <div class="floating-card card-three">
+
+            💜 Learn. Grow. Achieve.
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- FEATURES SECTION -->
+
+<section class="features section" id="features">
+
+
+    <div class="section-heading">
+
+
+        <span class="badge">
+
+            WHAT WE OFFER
+
+        </span>
+
+
+        <h2>
+
+            Everything You Need
+
+            <span>To Learn Better.</span>
+
+        </h2>
+
+
+        <p>
+
+            Smart educational tools designed to make
+
+            learning simple and enjoyable.
+
+        </p>
+
+
+    </div>
+
+
+
+    <div class="feature-grid">
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">🌐</div>
+
+            <h3>Language Translation</h3>
+
+            <p>
+
+                Translate educational content into
+
+                your preferred regional language.
+
+            </p>
+
+            <a href="#translator">Explore →</a>
+
+        </div>
+
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">📖</div>
+
+            <h3>AI Learning Assistant</h3>
+
+            <p>
+
+                Understand difficult educational
+
+                topics through simple explanations.
+
+            </p>
+
+            <a href="#learning">Explore →</a>
+
+        </div>
+
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">🤖</div>
+
+            <h3>Personal AI Tutor</h3>
+
+            <p>
+
+                Ask questions and receive helpful
+
+                explanations from your AI tutor.
+
+            </p>
+
+            <a href="#learning">Explore →</a>
+
+        </div>
+
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">📝</div>
+
+            <h3>Smart Quiz Generator</h3>
+
+            <p>
+
+                Generate educational questions
+
+                to test your knowledge.
+
+            </p>
+
+            <a href="#quiz">Explore →</a>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- TRANSLATOR SECTION -->
+
+<section class="workspace section" id="translator">
+
+
+    <div class="section-heading">
+
+
+        <span class="badge">
+
+            BREAK LANGUAGE BARRIERS
+
+        </span>
+
+
+        <h2>
+
+            Translate Your Words
+
+            <span>Instantly.</span>
+
+        </h2>
+
+
+        <p>
+
+            Express yourself in the language
+
+            you understand best.
+
+        </p>
+
+
+    </div>
+
+
+
+    <div class="tool-card">
+
+
+        <div class="tool-heading">
+
+            <span class="tool-icon">🌐</span>
+
+            <h3>Language Translator</h3>
+
+        </div>
+
+
+        <textarea
+
+            id="translateText"
+
+            placeholder="Enter your text here..."
+
+        ></textarea>
+
+
+        <label for="translateLanguage">
+
+            Select Target Language
+
+        </label>
+
+
+        <select id="translateLanguage">
+
+            <option>Telugu</option>
+
+            <option>Hindi</option>
+
+            <option>Tamil</option>
+
+            <option>Kannada</option>
+
+            <option>Malayalam</option>
+
+            <option>English</option>
+
+        </select>
+
+
+        <button onclick="runAI('translate','translateText','translateLanguage')">
+
+            Translate Now ✨
+
+        </button>
+
+
+        <div id="translateResult" class="result"></div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- AI LEARNING SECTION -->
+
+<section class="learning section" id="learning">
+
+
+    <div class="section-heading">
+
+
+        <span class="badge">
+
+            LEARN SMARTER
+
+        </span>
+
+
+        <h2>
+
+            Your Personal
+
+            <span>AI Learning Space.</span>
+
+        </h2>
+
+
+        <p>
+
+            Learn complex subjects with simple,
+
+            personalized explanations.
+
+        </p>
+
+
+    </div>
+
+
+
+    <div class="learning-grid">
+
+
+
+        <!-- AI LESSON -->
+
+        <div class="tool-card">
+
+
+            <div class="tool-heading">
+
+                <span class="tool-icon">📚</span>
+
+                <h3>AI Learning Assistant</h3>
+
+            </div>
+
+
+            <p>
+
+                Generate simple lessons for any educational topic.
+
+            </p>
+
+
+            <input
+
+                type="text"
+
+                id="lessonText"
+
+                placeholder="Enter a topic e.g. Photosynthesis"
+
+            >
+
+
+            <select id="lessonLanguage">
+
+                <option>Telugu</option>
+
+                <option>Hindi</option>
+
+                <option>Tamil</option>
+
+                <option>Kannada</option>
+
+                <option>English</option>
+
+            </select>
+
+
+            <button onclick="runAI('lesson','lessonText','lessonLanguage')">
+
+                Generate Lesson ✨
+
+            </button>
+
+
+            <div id="lessonResult" class="result"></div>
+
+
+        </div>
+
+
+
+        <!-- AI TUTOR -->
+
+        <div class="tool-card">
+
+
+            <div class="tool-heading">
+
+                <span class="tool-icon">🤖</span>
+
+                <h3>Ask Your AI Tutor</h3>
+
+            </div>
+
+
+            <p>
+
+                Ask questions and understand concepts easily.
+
+            </p>
+
+
+            <textarea
+
+                id="questionText"
+
+                placeholder="Ask your educational question..."
+
+            ></textarea>
+
+
+            <select id="questionLanguage">
+
+                <option>English</option>
+
+                <option>Telugu</option>
+
+                <option>Hindi</option>
+
+                <option>Tamil</option>
+
+                <option>Kannada</option>
+
+            </select>
+
+
+            <button onclick="runAI('ask','questionText','questionLanguage')">
+
+                Ask AI Tutor ✨
+
+            </button>
+
+
+            <div id="askResult" class="result"></div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- QUIZ SECTION -->
+
+<section class="quiz-section section" id="quiz">
+
+
+    <div class="section-heading">
+
+
+        <span class="badge">
+
+            TEST YOUR KNOWLEDGE
+
+        </span>
+
+
+        <h2>
+
+            Learn Through
+
+            <span>Interactive Quizzes.</span>
+
+        </h2>
+
+
+        <p>
+
+            Practice your knowledge with AI-generated questions.
+
+        </p>
+
+
+    </div>
+
+
+
+    <div class="tool-card quiz-card">
+
+
+        <div class="tool-heading">
+
+            <span class="tool-icon">📝</span>
+
+            <h3>AI Quiz Generator</h3>
+
+        </div>
+
+
+        <p>
+
+            Generate five practice questions on your favourite topic.
+
+        </p>
+
+
+        <input
+
+            type="text"
+
+            id="quizText"
+
+            placeholder="Enter topic e.g. Python Programming"
+
+        >
+
+
+        <select id="quizLanguage">
+
+            <option>English</option>
+
+            <option>Telugu</option>
+
+            <option>Hindi</option>
+
+            <option>Tamil</option>
+
+        </select>
+
+
+        <button onclick="runAI('quiz','quizText','quizLanguage')">
+
+            Generate Quiz ✨
+
+        </button>
+
+
+        <div id="quizResult" class="result"></div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ANALYTICS SECTION -->
+
+<section class="analytics section" id="analytics">
+
+
+    <div class="section-heading">
+
+
+        <span class="badge">
+
+            YOUR LEARNING JOURNEY
+
+        </span>
+
+
+        <h2>
+
+            Track Your
+
+            <span>Progress.</span>
+
+        </h2>
+
+
+        <p>
+
+            Monitor your educational activities
+
+            through your learning dashboard.
+
+        </p>
+
+
+    </div>
+
+
+
+    <div class="analytics-card">
+
+
+        <div class="analytics-heading">
+
+            <h3>📊 Learning Activity Dashboard</h3>
+
+
+            <button onclick="loadAnalytics()">
+
+                Refresh Analytics ↻
+
+            </button>
+
+        </div>
+
+
+        <canvas id="analyticsChart"></canvas>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+
+    <div class="footer-content">
+
+
+        <div class="logo">
+
+            <span>✦</span> Vidyora
+
+        </div>
+
+
+        <p>
+
+            Empowering Education Through Every Language.
+
+        </p>
+
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#features">Features</a>
+
+            <a href="#translator">Translator</a>
+
+            <a href="#learning">AI Learning</a>
+
+        </div>
+
+
+        <p class="copyright">
+
+            © 2026 Vidyora
+
+        </p>
+
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- CHART.JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+</body>
+
+</html>
