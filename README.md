@@ -251,7 +251,7 @@ VIDYORA supports the following languages:
 
 1. P. Rakshitha
 2. V. Charani
-3. S. Priyanka
+3. S. Chowditha priyanka
 
 ---
 
